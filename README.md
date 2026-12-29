@@ -1,21 +1,18 @@
-Sowda Android App
+# Sowda Android App
 
 Sowda is an Android business management application.
 
-Features
+## Features
+* Sales Management
+* Purchase Management
+* Stock Management
+* Customer Management
+* Accounts Management
+* Firebase Push Notifications
+* Automatic App Update System
 
-- Sales Management
-- Purchase Management
-- Stock Management
-- Customer Management
-- Accounts Management
-- Firebase Push Notifications
-- Automatic App Update System
+## Downloads
+[Latest Release](https://github.com/engbd/Sowda/releases/latest)
 
-Downloads
-
-Download the latest Android APK from the Releases section.
-
-Version
-
-Latest version: 1.0.0
+## Version
+Latest version: 1.0.1
